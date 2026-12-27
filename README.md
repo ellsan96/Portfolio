@@ -6,6 +6,7 @@ Source of [sarasanjabi.site](https://sarasanjabi.site).
 - `site/silvarite-10s.mp4`, `site/silvarite-poster.jpg`: the SILVARITE gameplay video and its cover
 - `site/road-rage-poster.jpg`: the ROAD RAGE video cover; the video itself plays from Streamable
 - `site/the-maze-poster.jpg`: THE MAZE video cover; the video itself plays from Streamable
+- `site/parastoo-poster.jpg`, `site/tehran-2077-poster.jpg`: the Parastoo and Tehran 2077 video covers; the videos themselves play from Streamable
 - `site/tattoo-shop/`: the Tattoo Shop trailer cover and gallery pictures (`-800` files are the small versions); the trailer itself plays from Streamable
 - `site/lantern-poster.jpg`: The Lantern Between Worlds trailer cover; the trailer itself plays from Streamable
 - `scripts/build.py`: builds the version to deploy
